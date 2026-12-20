@@ -1,0 +1,13 @@
+{
+  "name": "세계 수도 사전",
+  "short_name": "세계 수도",
+  "description": "전 세계 국가와 수도 검색 및 퀴즈",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b1424",
+  "theme_color": "#10233f",
+  "icons": [
+    {"src":"icons/icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}
+  ]
+}
